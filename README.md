@@ -28,4 +28,4 @@ Application web de traçabilité industrielle permettant la gestion de lots, le 
 
 ## Capture d'écran de l'application
 
-![Capture d'écran de l'application](screenshots/screenshot1.png)
+![Aperçu de l’application](screenshots/screenshots1.png)
